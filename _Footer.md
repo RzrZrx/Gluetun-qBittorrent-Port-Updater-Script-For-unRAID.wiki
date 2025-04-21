@@ -1,0 +1,1 @@
+[Wiki](https://github.com/RzrZrx/Gluetun-qBittorrent-Port-Updater-Script-For-unRAID/blob/main/Setup/Setup%20Gluetun.md)
