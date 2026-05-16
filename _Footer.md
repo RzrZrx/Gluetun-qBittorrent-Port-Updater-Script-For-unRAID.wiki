@@ -1,1 +1,1 @@
-## [Click Here – Because You’ll Mess It Up Without It. README or Regret It.](https://github.com/RzrZrx/Gluetun-qBittorrent-Port-Updater-Script-For-unRAID/blob/main/Setup/Setup%20Gluetun%20qBittorrent%20Port%20Synchronization%20Script%20.md)
+## [Click Here – Because You’ll Mess It Up Without It. README or Regret It.](https://github.com/RzrZrx/Gluetun-qBittorrent-Port-Updater-Script-For-unRAID/blob/main/docs/installation/setup-gluetun-qbittorrent-port-sync.md)
